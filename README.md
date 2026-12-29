@@ -7,4 +7,4 @@ A responsive web interface developed with **HTML** and **Bootstrap** as part of 
 - Bootstrap
 
 ## Files
-- `pricing.html` — Responsive pricing page layout
+- `index.html` — Responsive pricing page layout
